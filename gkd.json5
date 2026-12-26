@@ -1,7 +1,7 @@
 {
   "id": 20261109,
   "name": "东浩的 GKD 规则",
-  "version": 5,
+  "version": 6,
   "author": "tongdonghao",
   "updateUrl": "https://raw.githubusercontent.com/tongdhW/gkd-personal-subscription/main/gkd.json5",
   "apps": [
@@ -78,7 +78,7 @@
         },
         {
           "key": 4,
-          "name": "全屏广告-悬浮球插屏广告",
+          "name": "全屏广告-穿山甲插屏广告",
           "enable": true,
           "rules": [
             {
@@ -88,6 +88,14 @@
                 "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity"
               ],
               "matches": "[text*=\"关闭悬浮球\"] < ViewGroup < ViewGroup < ViewGroup - ViewGroup[childCount=2] > ViewGroup[childCount=1] > ViewGroup[childCount=1] > ViewGroup[childCount=1] > ImageView[visibleToUser=true]"
+            },
+            {
+              "key": 1,
+              "fastQuery": true,
+              "activityIds": [
+                "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity"
+              ],
+              "matches": "[text=\"反馈\"] < ViewGroup + ViewGroup[childCount=1] > ImageView[visibleToUser=true]"
             }
           ]
         }
