@@ -1,7 +1,7 @@
 {
   "id": 20261109,
   "name": "东浩的 GKD 规则",
-  "version": 6,
+  "version": 7,
   "author": "tongdonghao",
   "updateUrl": "https://raw.githubusercontent.com/tongdhW/gkd-personal-subscription/main/gkd.json5",
   "apps": [
@@ -96,6 +96,14 @@
                 "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity"
               ],
               "matches": "[text=\"反馈\"] < ViewGroup + ViewGroup[childCount=1] > ImageView[visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "fastQuery": false,
+              "activityIds": [
+                "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity"
+              ],
+              "matches": "[text=\"反馈\"] < View + View[childCount=1] > View[childCount=1] > Image[visibleToUser=true][width>0][height>0]"
             }
           ]
         }
